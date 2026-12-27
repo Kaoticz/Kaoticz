@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -84,7 +84,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1869 Commits
+                            1880 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -224,7 +224,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M0 1.75A.75.75 0 01.75 1h4.253c1.227 0 2.317.59 3 1.501A3.744 3.744 0 0111.006 1h4.245a.75.75 0 01.75.75v10.5a.75.75 0 01-.75.75h-4.507a2.25 2.25 0 00-1.591.659l-.622.621a.75.75 0 01-1.06 0l-.622-.621A2.25 2.25 0 005.258 13H.75a.75.75 0 01-.75-.75V1.75zm8.755 3a2.25 2.25 0 012.25-2.25H14.5v9h-3.757c-.71 0-1.4.201-1.992.572l.004-7.322zm-1.504 7.324l.004-5.073-.002-2.253A2.25 2.25 0 005.003 2.5H1.5v9h3.757a3.75 3.75 0 011.994.574z"/>
                                     </svg>
-                                    57 views in last two weeks
+                                    63 views in last two weeks
                                 </div>
                             </section>
                         </div>
@@ -348,14 +348,14 @@ Owner of @Akko-Bot and @Miaumarro</div>
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="204.12710203111197" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="204.12710203111197" y="0" width="166.14668356346283" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="370.27378559457475" y="0" width="41.511294617293004" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="411.78508021186775" y="0" width="16.885348607788426" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="428.6704288196562" y="0" width="11.756482047672067" height="8" fill="#ff3e00"/>
-                    <rect mask="url(#languages-bar)" x="440.4269108673283" y="0" width="9.876135917165296" height="8" fill="#7e7eff"/>
-                    <rect mask="url(#languages-bar)" x="450.3030467844936" y="0" width="7.03149139089588" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="457.3345381753894" y="0" width="2.6654618246105306" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="211.38788042128402" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="211.38788042128402" y="0" width="161.43202148243606" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="372.81990190372005" y="0" width="40.33334918697254" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="413.1532510906926" y="0" width="16.406201440366033" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="429.55945253105864" y="0" width="11.42287418426106" height="8" fill="#ff3e00"/>
+                    <rect mask="url(#languages-bar)" x="440.9823267153197" y="0" width="9.59588570381728" height="8" fill="#7e7eff"/>
+                    <rect mask="url(#languages-bar)" x="450.578212419137" y="0" width="6.831962245187351" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="457.41017466432436" y="0" width="2.5898253356756453" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -367,8 +367,8 @@ Owner of @Akko-Bot and @Miaumarro</div>
                                 C#
                             </div>
                             <small>
-                                <div>1.71 MB</div>
-                                <div>44.38%</div>
+                                <div>1.83 MB</div>
+                                <div>45.95%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -380,7 +380,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>348 kB</div>
-                                <div>9.02%</div>
+                                <div>8.77%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -392,7 +392,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>98.6 kB</div>
-                                <div>2.56%</div>
+                                <div>2.48%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -404,7 +404,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>59 kB</div>
-                                <div>1.53%</div>
+                                <div>1.49%</div>
                             </small>
                         </div>
                     </section>
@@ -418,7 +418,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>1.39 MB</div>
-                                <div>36.12%</div>
+                                <div>35.09%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -430,7 +430,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>141 kB</div>
-                                <div>3.67%</div>
+                                <div>3.57%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -442,7 +442,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>82.9 kB</div>
-                                <div>2.15%</div>
+                                <div>2.09%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -454,7 +454,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
                             </div>
                             <small>
                                 <div>22.3 kB</div>
-                                <div>0.58%</div>
+                                <div>0.56%</div>
                             </small>
                         </div>
                     </section>
@@ -488,7 +488,7 @@ Owner of @Akko-Bot and @Miaumarro</div>
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 26 Dec 2026, 21:21:46 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 27 Dec 2026, 03:51:03 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
